@@ -1,16 +1,21 @@
-## Hi there 👋
+# Lokesh Krishnan K — Embedded Systems & IoT Engineer
 
-<!--
-**lokesh-krish/lokesh-krish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Physics (Electronics) | ESP32 · Embedded C/C++ · GPS · USB HID · RF · LVGL | Open to Work
 
-Here are some ideas to get you started:
+Building embedded systems that work when the network doesn't.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | Stack | Status |
+|---------|-------|--------|
+| Offline GPS Navigation System | ESP32-S3 · LVGL · TinyGPS++ · OpenStreetMap | ✅ Working prototype |
+| USB HID Touch Interface | ESP32-S3 · Arduino USB · LVGL | ✅ Working prototype |
+| nRF24L01 RF Binding System | Arduino · nRF24L01 · EEPROM | ✅ Working prototype |
+| GaN Gate Driver EMI Analysis | LTspice · GaN HEMT · PCB layout | ✅ Simulation complete |
+
+## Skills
+`Embedded C/C++` `ESP32` `Arduino` `LVGL` `FreeRTOS` `GPS/NMEA` `IMU` `USB HID` `I2C` `SPI` `UART` `RF` `LTspice` `Python` `Raspberry Pi`
+
+## Contact
+📧 lokeshkrishna2003@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/lokesh-krishnan)
+📍 Bengaluru, India — Open to roles in Bengaluru · Chennai · Hyderabad · Kerala · Tamil Nadu
